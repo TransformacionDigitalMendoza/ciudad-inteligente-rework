@@ -10,12 +10,12 @@
   <link rel="stylesheet" href="styles/styles.css" />
   <link rel="stylesheet" href="styles/gob-grid.css" />
   <link rel="stylesheet" href="styles/responsive.css">
-  <link rel="stylesheet" href="styles/responsive-fixes.css">
+
   <title>Document</title>
 </head>
 
 <body>
-  <section class="hero-wrapper">
+  <section class="hero-wrapper" id="inicio">
     <section class="hero-section">
       <div class="hero-title">
         <div class="logo">
@@ -27,9 +27,10 @@
         <div class="hero-direct-links">
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=transformaciondigitalmendoza@gmail.com" target="_blank"
             rel="noopener noreferrer" class="hero-btn1">Contactános<i class="fa-solid fa-envelope"></i></a>
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=transformaciondigitalmendoza@gmail.com" target="_blank"
-            rel="noopener noreferrer" class="hero-btn2">Información pública<i class="fa-solid fa-folder-open"></i></a>
-          <a href="pages/g-algortimica/index.html" rel="noopener noreferrer" class="hero-btn3">Gobernanza algoritmica<i
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSepNXZeVYKPUzaaaFHSXNwO_8_0fP-aqDqtQyxBAMlxS-0pJw/viewform?embedded=true"
+            target="_blank" rel="noopener noreferrer" class="hero-btn2">Información pública<i
+              class="fa-solid fa-folder-open"></i></a>
+          <a href="#g-algoritmica" rel="noopener noreferrer" class="hero-btn3">Gobernanza algoritmica<i
               class="fa-solid fa-diagram-project"></i></a>
         </div>
 
@@ -38,7 +39,7 @@
       <div class="hero-bkg">
         <video id="video1" class="video-player active" playsinline muted autoplay loop>
           <source
-            src="https://www.dropbox.com/scl/fi/9kjhudn7m3aa561ulz6qy/gob-abierto.mp4?rlkey=xri6g2bdvjxqo1bzwcpktrrlw&st=q0jgof4i&raw=1"
+            src="https://www.dropbox.com/scl/fi/lp5ie9gjqtna58ou58j2z/12421216_3840_2160_30fps.mp4?rlkey=7bqrekitp2i85gn2goet5spqx&st=rivbsdnu&raw=1"
             type="video/mp4" />
         </video>
 
@@ -69,14 +70,17 @@
             sensores y plataformas digitales para anticipar necesidades,
             resolver problemas y construir una ciudad más sostenible.
           </p>
-          <span class="hero-bkg-hint">Conocé nuestro trabajo</span>
+          <span class="hero-bkg-hint showcase__cta algoritmica-showcase__cta">Conocé nuestro trabajo <i class="fa-solid fa-eye"></i></span>
+          <a class="showcase__cta algoritmica-showcase__cta" href="/assets/images/Segundo Plan de Acción de Gobierno Abierto.pdf" data-modal-target="pdf-modal" data-modal-title="Segundo Plan de Acción de Gobierno Abierto">Plan de acción
+            <i class="fa-solid fa-rocket"></i></a>
         </div>
         <div class="hero-aside-logos">
           <div class="hero-medal" tabindex="0" aria-describedby="medal-wwc">
             <img src="assets/images/WWC-GOLD.png" alt="wwc-gold">
             <div class="hero-medal__tip" id="medal-wwc" role="tooltip">
               <h3>What Works Cities Gold</h3>
-              <p>Reconocimiento internacional a las ciudades que usan datos y evidencia para tomar mejores decisiones de gobierno.</p>
+              <p>Reconocimiento internacional a las ciudades que usan datos y evidencia para tomar mejores decisiones de
+                gobierno.</p>
             </div>
           </div>
           <div class="hero-medal" tabindex="0" aria-describedby="medal-faro">
@@ -91,8 +95,9 @@
     </section>
   </section>
   <section class="hero" id="hero" aria-label="Portada">
-    <video class="hero__video" id="heroVideo" src="https://www.dropbox.com/scl/fi/9kjhudn7m3aa561ulz6qy/gob-abierto.mp4?rlkey=xri6g2bdvjxqo1bzwcpktrrlw&st=q0jgof4i&raw=1" autoplay muted loop
-      playsinline preload="auto" aria-hidden="true"></video>
+    <video class="hero__video" id="heroVideo"
+      src="https://www.dropbox.com/scl/fi/9kjhudn7m3aa561ulz6qy/gob-abierto.mp4?rlkey=xri6g2bdvjxqo1bzwcpktrrlw&st=q0jgof4i&raw=1"
+      autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     <div class="hero__shade"></div>
 
 
@@ -106,7 +111,8 @@
         <p class="card__text">Tecnología e innovación al servicio de una ciudad más conectada,
           eficiente y cercana a sus ciudadanos.</p>
         <div class="card__actions">
-          <a class="cta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=transformaciondigitalmendoza@gmail.com"
+          <a class="cta"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=transformaciondigitalmendoza@gmail.com"
             target="_blank" rel="noopener noreferrer"><span>Contactános</span></a>
           <button class="cta cta--ghost" id="openBtn" type="button" aria-expanded="false" aria-controls="reveal">
             <span>Conocé nuestro trabajo</span>
@@ -129,7 +135,9 @@
   <!-- ===== STICKY NAV: píldora fija en pantalla (posición animada por hero-scroll.js) ===== -->
   <nav class="sticky-nav-header hero-nav" aria-label="Navegación principal">
     <div class="nav-logo">
-      <img src="assets/images/logo.png" alt="">
+      <a href="#inicio" data-scroll-top aria-label="Ir al inicio">
+        <img src="assets/images/logo.png" alt="Ciudad Inteligente">
+      </a>
     </div>
     <ul class="hero-nav__list">
 
@@ -203,27 +211,27 @@
       </li>
 
       <li class="hero-nav__li">
-        <div class="hero-nav__row">
+        <div class="hero-nav__row hero-nav__row--plain">
+          <a class="hero-nav__item" href="#g-algoritmica">
+            <span class="hero-nav__label">Gobernanza</span>
+            <span class="hero-nav__value">Algorítmica</span>
+          </a>
+        </div>
+      </li>
+
+      <li class="hero-nav__li">
+        <div class="hero-nav__row hero-nav__row--plain">
           <a class="hero-nav__item" href="#agenda">
             <span class="hero-nav__label">Agenda</span>
             <span class="hero-nav__value">Internacional</span>
           </a>
-          <button type="button" class="hero-nav__chevron" aria-label="Abrir submenú" aria-haspopup="true"
-            aria-expanded="false"><i class="fa-solid fa-chevron-down"></i></button>
         </div>
-        <ul class="hero-nav__dropdown">
-          <li><a href="#agenda">Membresías</a></li>
-          <li><a href="#agenda">Certificaciones</a></li>
-          <li><a href="#agenda">Reconocimientos</a></li>
-          <li><a href="#agenda">Cooperaciones</a></li>
-        </ul>
       </li>
 
       <li class="hero-nav__li">
         <div class="hero-nav__row hero-nav__row--plain">
           <a class="hero-nav__item" href="pages/team/index.html" data-pt-link>
             <span class="hero-nav__label">Equipo</span>
-            <span class="hero-nav__value">Conocé al equipo</span>
           </a>
         </div>
       </li>
@@ -231,8 +239,93 @@
     </ul>
     <a class="hero-nav__cta" aria-label="Contactanos"
       href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=transformaciondigitalmendoza@gmail.com"
-      target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-right-long"></i></a>
+      target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i></a>
   </nav>
+
+  <!-- ===== NAV RESPONSIVE (hamburguesa): visible solo en <= 992px ===== -->
+  <header class="m-nav" id="mNav">
+    <div class="m-nav__bar">
+      <a class="m-nav__logo" href="#inicio" data-scroll-top aria-label="Ir al inicio">
+        <img src="assets/images/logo.png" alt="Ciudad Inteligente">
+      </a>
+      <div class="m-nav__actions">
+        <a class="m-nav__contact" aria-label="Contactanos"
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=transformaciondigitalmendoza@gmail.com"
+          target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i></a>
+        <button type="button" class="m-nav__toggle" id="mNavToggle" aria-label="Abrir menú" aria-expanded="false"
+          aria-controls="mNavPanel">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="m-nav__panel" id="mNavPanel" aria-label="Navegación principal">
+      <ul class="m-nav__list">
+        <li>
+          <details class="m-nav__group">
+            <summary><span class="m-nav__label">Gestión</span><span class="m-nav__value">Basada en evidencias</span></summary>
+            <ul class="m-nav__sublist">
+              <li><a href="#gestion">Ver sección</a></li>
+              <li><a href="#gestion-productos">Productos Digitales</a></li>
+              <li><a href="#gestion-ciencia-datos">Ciencia de Datos</a></li>
+              <li><a href="#gestion-ia">Inteligencia Artificial</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="m-nav__group">
+            <summary><span class="m-nav__label">Gobierno</span><span class="m-nav__value">Abierto</span></summary>
+            <ul class="m-nav__sublist">
+              <li><a href="#gobierno">Ver sección</a></li>
+              <li>
+                <details class="m-nav__group m-nav__group--sub">
+                  <summary>Datos abiertos</summary>
+                  <ul class="m-nav__sublist">
+                    <li><a href="#gob-datos-abiertos">Ver sección</a></li>
+                    <li><a href="https://datos.ciudaddemendoza.gob.ar/">Portal de datos abiertos</a></li>
+                    <li><a href="https://geoportalciudadano.ciudaddemendoza.gob.ar/">Geoportal Ciudadano</a></li>
+                    <li><a href="#gob-datos-abiertos">Finanzas Públicas</a></li>
+                  </ul>
+                </details>
+              </li>
+              <li>
+                <details class="m-nav__group m-nav__group--sub">
+                  <summary>Información pública</summary>
+                  <ul class="m-nav__sublist">
+                    <li><a href="#gob-informacion-publica">Ver sección</a></li>
+                    <li><a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSepNXZeVYKPUzaaaFHSXNwO_8_0fP-aqDqtQyxBAMlxS-0pJw/viewform?embedded=true">Formulario de acceso</a></li>
+                    <li><a
+                        href="https://app.powerbi.com/links/llDJrfIwQ6?ctid=0721310f-61d7-418e-9875-38190c737f8a&amp;pbi_source=linkShare&amp;bookmarkGuid=bebe9b9a-21ae-426a-bdef-5433b42c1fb6">Tablero de pedidos</a></li>
+                    <li><a href="https://eticapublica.mendoza.gov.ar/">Ley 9070 y ordenanzas</a></li>
+                  </ul>
+                </details>
+              </li>
+              <li>
+                <details class="m-nav__group m-nav__group--sub">
+                  <summary>Participación ciudadana</summary>
+                  <ul class="m-nav__sublist">
+                    <li><a href="#gob-participacion-ciudadana">Ver sección</a></li>
+                    <li><a href="https://gobiernoabierto.ciudaddemendoza.gob.ar/presupuesto-participativo.html">Presupuesto Participativo</a></li>
+                    <li><a href="#gob-participacion-ciudadana">Seguridad Ciudadana</a></li>
+                  </ul>
+                </details>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <a class="m-nav__link" href="#g-algoritmica"><span class="m-nav__label">Gobernanza</span><span class="m-nav__value">Algorítmica</span></a>
+        </li>
+        <li>
+          <a class="m-nav__link" href="#agenda"><span class="m-nav__label">Agenda</span><span class="m-nav__value">Internacional</span></a>
+        </li>
+        <li>
+          <a class="m-nav__link" href="pages/team/index.html" data-pt-link><span class="m-nav__label">Equipo</span></a>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
 
   <section class="gestion" id="gestion">
@@ -252,8 +345,6 @@
               </div>
               <canvas id="g-chart"></canvas>
               <div class="showcase__foot gestion-showcase__foot">
-                <a class="showcase__cta gestion-showcase__cta" href="#gSlider">Conocé nuestro trabajo <i
-                    class="fa-solid fa-arrow-right-long"></i></a>
               </div>
             </div>
 
@@ -433,7 +524,7 @@
                           </p>
                           <div class="g-app-tags"><span>Población</span><span>Hogares</span></div>
                           <a class="g-app-btn"
-                            href="https://app.powerbi.com/view?r=eyJrIjoiZTQxYWM5NDYtOGQ3OS00ZGVkLTkzM2YtOTM4MzAyNjU4ODc5IiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9">Ver
+                            href="https://app.powerbi.com/view?r=eyJrIjoiZTQxYWM5NDYtOGQ3OS00ZGVkLTkzM2YtOTM4MzAyNjU4ODc5IiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9" data-modal-target="tablero-censo">Ver
                             tablero</a>
                         </article>
                         <article class="g-app g-app--red">
@@ -443,7 +534,7 @@
                           </p>
                           <div class="g-app-tags"><span>Seguridad vial</span><span>Tránsito</span></div>
                           <a class="g-app-btn"
-                            href="https://app.powerbi.com/view?r=eyJrIjoiOTUyMjRjNjctNTEwNy00ZTI3LTg3NDctZTZlMTI1YTZhOWJjIiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9">Ver
+                            href="https://app.powerbi.com/view?r=eyJrIjoiOTUyMjRjNjctNTEwNy00ZTI3LTg3NDctZTZlMTI1YTZhOWJjIiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9" data-modal-target="tablero-accidentes">Ver
                             tablero</a>
                         </article>
                         <article class="g-app g-app--green">
@@ -452,7 +543,7 @@
                           <p class="g-app-desc">Indicadores de recolección, reciclaje y tratamiento de residuos.</p>
                           <div class="g-app-tags"><span>Ambiente</span><span>Residuos</span></div>
                           <a class="g-app-btn"
-                            href="https://app.powerbi.com/view?r=eyJrIjoiM2RmNjhjYTMtYjBhYS00YjBjLWIzMTktZmFmZDQzMGZjZGQ3IiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9">Ver
+                            href="https://app.powerbi.com/view?r=eyJrIjoiM2RmNjhjYTMtYjBhYS00YjBjLWIzMTktZmFmZDQzMGZjZGQ3IiwidCI6IjA3MjEzMTBmLTYxZDctNDE4ZS05ODc1LTM4MTkwYzczN2Y4YSIsImMiOjR9" data-modal-target="tablero-girsu">Ver
                             tablero</a>
                         </article>
                         <article class="g-app g-app--yellow">
@@ -461,7 +552,7 @@
                           <p class="g-app-desc">Estado y avance de las obras públicas en toda la Ciudad.</p>
                           <div class="g-app-tags"><span>Infraestructura</span><span>Inversión</span></div>
                           <a class="g-app-btn"
-                            href="https://webgis.ciudaddemendoza.gob.ar/portal/apps/experiencebuilder/experience/?id=db1aaa8a98f04c01b06d89543bb686e1">Ver
+                            href="https://webgis.ciudaddemendoza.gob.ar/portal/apps/experiencebuilder/experience/?id=db1aaa8a98f04c01b06d89543bb686e1" data-modal-target="tablero-obras">Ver
                             tablero</a>
                         </article>
                       </div>
@@ -473,7 +564,8 @@
                           <h4 class="g-app-title">Geoportal ciudadano</h4>
                           <p class="g-app-desc">Explorá mapas, servicios y datos geográficos de la Ciudad.</p>
                           <div class="g-app-tags"><span>Mapas</span><span>Territorio</span></div>
-                          <a class="g-app-btn" href="#">Explorar geoportal</a>
+                          <a class="g-app-btn"
+                            href="https://geoportalciudadano.ciudaddemendoza.gob.ar/index.html">Explorar geoportal</a>
                         </article>
                         <article class="g-app g-app--green">
                           <span class="g-app-icon"><i class="fa-solid fa-chart-line"></i></span>
@@ -494,7 +586,9 @@
                           <h4 class="g-app-title">Gestión ambiental</h4>
                           <p class="g-app-desc">Consultá iniciativas, datos y acciones para una ciudad sostenible.</p>
                           <div class="g-app-tags"><span>Ambiente</span><span>Sostenibilidad</span></div>
-                          <a class="g-app-btn" href="#">Conocer iniciativas</a>
+                          <a class="g-app-btn"
+                            href="https://gobiernoabierto.ciudaddemendoza.gob.ar/comite-cambio-climatico.html">Conocer
+                            iniciativas</a>
                         </article>
                         <article class="g-app g-app--blue">
                           <span class="g-app-icon"><i class="fa-solid fa-map-location-dot"></i></span>
@@ -572,6 +666,7 @@
     </div>
 
   </section>
+  <div class="wave-divider" style="--from:aliceblue;--to:#242424" aria-hidden="true"><i class="w w--1"></i><i class="w w--2"></i><i class="w w--3"></i></div>
   <section class="gobierno-abierto" id="gobierno-abierto" aria-label="Gobierno abierto">
     <div class="gobierno-main">
       <div class="showcase gobierno-showcase showcase--gobierno">
@@ -591,8 +686,6 @@
                 <canvas id="win-canvas"></canvas>
               </div>
               <div class="showcase__foot gobierno-showcase__foot">
-                <a class="showcase__cta gobierno-showcase__cta" href="#gobierno-abierto-selector">Explorá los servicios
-                  <i class="fa-solid fa-arrow-right-long"></i></a>
                 <p class="showcase__trust gobierno-showcase__trust"><i class="fa-solid fa-star" aria-hidden="true"></i>
                   Información pública, datos
                   abiertos y participación ciudadana</p>
@@ -772,7 +865,8 @@
 
   </section>
 
-  <section class="g-algoritmica">
+  <div class="wave-divider" style="--from:#242424;--to:aliceblue" aria-hidden="true"><i class="w w--1"></i><i class="w w--2"></i><i class="w w--3"></i></div>
+  <section class="g-algoritmica" id="g-algoritmica">
     <div class="g-algoritmica-title">
       <div class="network" aria-hidden="true">
         <canvas id="c"></canvas>
@@ -793,12 +887,17 @@
                     832/2024,</strong> el Comité Local de Inteligencia Artificial es un espacio de planificación, debate
                   y articulación que busca promover la incorporación responsable de estas tecnologías en el ámbito
                   municipal.</p>
+                <a class="showcase__cta algoritmica-showcase__cta algoritmica-showcase__cta--ghost"
+                  href="/assets/images/Acta Compromiso CLIA.pdf" data-modal-target="pdf-modal" data-modal-title="Acta de compromiso">Acta de compromiso
+                  <i class="fa-solid fa-arrow-right-long"></i></a>
               </div>
               <div class="showcase__foot algoritmica-showcase__foot">
                 <div class="algoritmica-showcase__actions">
-                  <a class="showcase__cta algoritmica-showcase__cta" href="#objetivos-ordenanza">Ordenanza <i
+                  <a class="showcase__cta algoritmica-showcase__cta"
+                    href="/assets/images/Ordenanza N° 4221_2025  Uso estratégico de la IA (1).pdf" data-modal-target="pdf-modal" data-modal-title="Ordenanza N.º 4221/2025">Ordenanza <i
                       class="fa-solid fa-arrow-right-long"></i></a>
-                  <a class="showcase__cta algoritmica-showcase__cta algoritmica-showcase__cta--ghost" href="#">Decreto
+                  <a class="showcase__cta algoritmica-showcase__cta algoritmica-showcase__cta--ghost"
+                    href="/assets/images/Decreto Comité  IA.pdf" data-modal-target="pdf-modal" data-modal-title="Decreto Comité de IA">Decreto
                     <i class="fa-solid fa-arrow-right-long"></i></a>
                 </div>
                 <p class="showcase__trust algoritmica-showcase__trust"><i class="fa-solid fa-star"
@@ -870,7 +969,7 @@
       </div>
     </div>
   </section>
-
+  <div class="wave-divider" style="--from:#f0f8ff;--to:aliceblue" aria-hidden="true"><i class="w w--1"></i><i class="w w--2"></i><i class="w w--3"></i></div>
   <section class="agenda" id="agenda">
     <div class="agenda-top">
       <h2>Agenda</h2>
@@ -916,8 +1015,8 @@
       <form class="news-form" id="newsletter-form" novalidate>
         <div class="news-form__row">
           <label class="visually-hidden" for="newsletter-email">Correo electrónico</label>
-          <input type="email" id="newsletter-email" name="email" placeholder="tuemail@ejemplo.com"
-            autocomplete="email" required />
+          <input type="email" id="newsletter-email" name="email" placeholder="tuemail@ejemplo.com" autocomplete="email"
+            required />
           <button type="submit" class="news-form__btn" id="newsletter-submit">Suscribirse</button>
         </div>
 
@@ -934,6 +1033,7 @@
     </div>
   </section>
   <footer class="site-footer">
+    <div class="footer-waves" aria-hidden="true"><i class="w w--1"></i><i class="w w--2"></i></div>
     <div class="footer-inner">
 
       <div class="footer-brand">
@@ -943,12 +1043,6 @@
         </div>
         <p class="brand-tagline">Desarrollamos soluciones digitales que mejoran los servicios públicos, optimizan la
           gestión municipal y facilitan una relación más simple y directa con la comunidad.</p>
-        <div class="social-row">
-          <a href="#" aria-label="X">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="YouTube">▶</a>
-        </div>
       </div>
 
       <div class="footer-col">
@@ -989,159 +1083,268 @@
     </div>
   </footer>
 
-  <dialog class="ia-modal ia-modal--yellow" id="ia-modal-1" aria-labelledby="ia-modal-1-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
-        aria-hidden="true"></i></button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <span class="ia-modal-status ia-modal-status--live">En curso</span>
-        <h3 class="ia-modal-title" id="ia-modal-1-title">Gemelo Digital de Seguridad Ciudadana</h3>
-      </div>
-      <div class="ia-modal-right">
-        <p>Impulsamos el desarrollo de un Gemelo Digital de Seguridad Ciudadana, una iniciativa que busca integrar
-          información de distintas fuentes municipales y provinciales para fortalecer la prevención, el monitoreo y la
-          respuesta ante situaciones de inseguridad.</p>
-        <p>A través de herramientas de visualización geoespacial, ciencia de datos e inteligencia artificial, el
-          proyecto propone transformar grandes volúmenes de información en conocimiento útil para la toma de decisiones.
-        </p>
-        <p>Su desarrollo contempla la incorporación progresiva de sistemas de alertas inteligentes, análisis de
-          patrones, simulaciones territoriales y modelos predictivos, con el objetivo de anticipar riesgos, optimizar la
-          distribución de recursos y diseñar estrategias de prevención más eficientes.</p>
-        <p>Esta iniciativa representa un paso hacia una gestión de la seguridad más integrada, proactiva y basada en
-          evidencia, donde la innovación tecnológica se pone al servicio de una ciudad más segura.</p>
-      </div>
-    </div>
-  </dialog>
+<button type="button" class="back-to-top" id="backToTop" data-scroll-top aria-label="Volver al inicio">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
 
-  <dialog class="ia-modal ia-modal--blue" id="ia-modal-2" aria-labelledby="ia-modal-2-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
-        aria-hidden="true"></i></button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <span class="ia-modal-status ia-modal-status--live">En curso</span>
-        <h3 class="ia-modal-title" id="ia-modal-2-title">Modelo Predictivo de Ausentismo en Centros de Salud</h3>
-      </div>
-      <div class="ia-modal-right">
-        <p>Desde la Municipalidad de la Ciudad de Mendoza impulsamos el desarrollo de un modelo predictivo de ausentismo
-          en los Centros de Atención Primaria de la Salud (CAPS), una herramienta que utiliza inteligencia artificial y
-          análisis de datos para anticipar posibles inasistencias a los turnos médicos.</p>
-        <p>A partir del análisis de información histórica, características de los turnos y patrones de asistencia, el
-          sistema identifica distintos niveles de riesgo y permite priorizar acciones preventivas de contacto y
-          seguimiento de pacientes.</p>
-        <p>La solución integra tecnologías de aprendizaje automático, procesamiento de datos y visualización interactiva
-          mediante un tablero de gestión que facilita el trabajo de los equipos municipales. Además, incorpora
-          mecanismos de trazabilidad y evaluación para garantizar un uso responsable y transparente de la información.
-        </p>
-        <p>El proyecto busca optimizar el aprovechamiento de los turnos disponibles, fortalecer la gestión de los
-          servicios de salud y contribuir a mejorar el acceso a la atención médica, transformando los datos en
-          herramientas concretas para la toma de decisiones.</p>
-        <p>Esta iniciativa representa un avance hacia una salud pública más inteligente, preventiva y centrada en las
-          personas, donde la tecnología acompaña a los equipos profesionales para mejorar la calidad de los servicios
-          municipales.</p>
-      </div>
-    </div>
-  </dialog>
+  <!-- =====================================================
+       CONTENEDOR ÚNICO DE MODALES
+       Todos los <dialog> del sitio viven acá, agrupados por tipo:
+         1) proyectos-ia  -> ia-modal-1 … ia-modal-7   (data-ia-modal)
+         2) documentos    -> pdf-modal                  (data-modal-target)
+         3) tableros      -> tablero-censo, tablero-accidentes,
+                             tablero-girsu, tablero-obras (data-modal-target)
+       ===================================================== -->
+  <div class="modals-root" id="modals-root">
 
-  <dialog class="ia-modal ia-modal--green" id="ia-modal-3" aria-labelledby="ia-modal-3-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
-        aria-hidden="true"></i></button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <span class="ia-modal-status ia-modal-status--proposed">Piloto propuesto</span>
-        <h3 class="ia-modal-title" id="ia-modal-3-title">Inteligencia urbana</h3>
-      </div>
-      <div class="ia-modal-right">
-        <p>Piloto orientado a incorporar inteligencia artificial sobre las cámaras existentes para detectar situaciones,
-          generar información y fortalecer la capacidad de respuesta municipal. La propuesta explora el uso de visión
-          artificial para transformar imágenes en datos útiles para la gestión urbana y la toma de decisiones.</p>
-      </div>
-    </div>
-  </dialog>
+    <!-- 1) Proyectos de IA -->
+    <section data-modal-group="proyectos-ia" aria-label="Modales de proyectos de IA">
+      <dialog class="ia-modal ia-modal--visual ia-modal--yellow" id="ia-modal-1" aria-labelledby="ia-modal-1-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
+            aria-hidden="true"></i></button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <span class="ia-modal-status ia-modal-status--live">En curso</span>
+            <h3 class="ia-modal-title" id="ia-modal-1-title">Gemelo Digital de Seguridad Ciudadana</h3>
+            <div class="ia-modal-text">
+              <p>Impulsamos el desarrollo de un Gemelo Digital de Seguridad Ciudadana, una iniciativa que busca integrar
+                información de distintas fuentes municipales y provinciales para fortalecer la prevención, el monitoreo y la
+                respuesta ante situaciones de inseguridad.</p>
+              <p>A través de herramientas de visualización geoespacial, ciencia de datos e inteligencia artificial, el
+                proyecto propone transformar grandes volúmenes de información en conocimiento útil para la toma de
+                decisiones.
+              </p>
+              <p>Su desarrollo contempla la incorporación progresiva de sistemas de alertas inteligentes, análisis de
+                patrones, simulaciones territoriales y modelos predictivos, con el objetivo de anticipar riesgos, optimizar
+                la
+                distribución de recursos y diseñar estrategias de prevención más eficientes.</p>
+              <p>Esta iniciativa representa un paso hacia una gestión de la seguridad más integrada, proactiva y basada en
+                evidencia, donde la innovación tecnológica se pone al servicio de una ciudad más segura.</p>
+            </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="twin" role="img"
+              aria-label="Animación de una ciudad con radar de alertas"></canvas>
+          </div>
+        </div>
+      </dialog>
 
-  <dialog class="ia-modal ia-modal--red" id="ia-modal-4" aria-labelledby="ia-modal-4-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
-        aria-hidden="true"></i></button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <span class="ia-modal-status ia-modal-status--proposed">Piloto propuesto</span>
-        <h3 class="ia-modal-title" id="ia-modal-4-title">Gestión documental inteligente</h3>
-      </div>
-      <div class="ia-modal-right">
-        <p>Piloto que explora el uso de inteligencia artificial para modernizar la gestión de documentos, normativa y
-          expedientes municipales. Permite realizar búsquedas semánticas, consultar documentación mediante lenguaje
-          natural y asistir a los equipos municipales durante la gestión de procedimientos administrativos.</p>
-      </div>
-    </div>
-  </dialog>
-  <dialog class="ia-modal ia-modal--yellow" id="ia-modal-5" aria-labelledby="ia-modal-5-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <h3 class="ia-modal-title" id="ia-modal-5-title">Un Comité de Inteligencia Artificial para orientar la
-          transformación</h3>
-      </div>
-      <div class="ia-modal-right">
-        <p>Como parte de este compromiso, promovemos el Comité de Inteligencia Artificial de la Ciudad de Mendoza, un
-          espacio institucional orientado a acompañar, coordinar y establecer criterios para la incorporación
-          responsable de estas tecnologías en las distintas áreas municipales.</p>
-        <p>A través de este enfoque buscamos garantizar que los proyectos de inteligencia artificial contemplen la
-          protección de datos, la supervisión humana, la prevención de sesgos y la evaluación continua de sus
-          resultados.</p>
-        <p>Nuestro objetivo es consolidar una administración pública que aproveche el potencial de la inteligencia
-          artificial para optimizar procesos, fortalecer las políticas públicas y mejorar los servicios a la ciudadanía,
-          manteniendo siempre a las personas en el centro de cada decisión.</p>
-      </div>
-    </div>
-  </dialog>
-  <dialog class="ia-modal ia-modal--yellow" id="ia-modal-6" aria-labelledby="ia-modal-5-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <h3 class="ia-modal-title" id="ia-modal-5-title">Piloto de evaluación de intervenciones para reducir el
-          ausentismo</h3>
-      </div>
-      <div class="ia-modal-right">
-        <span>Utilizamos evidencia científica para descubrir qué soluciones funcionan.</span>
-        <p>Predecir un problema es solo el primer paso. También necesitamos comprender qué intervenciones son realmente
-          efectivas para resolverlo.</p>
-        <p>En el marco de la iniciativa LAC AI Accelerator, impulsada por el Banco Mundial, y mediante la colaboración
-          entre la Municipalidad de la Ciudad de Mendoza, el Banco Mundial y NTT DATA, impulsamos un proyecto piloto que
-          integra modelos predictivos con metodologías de evaluación de impacto.</p>
-        <p>La propuesta contempla la implementación de ensayos controlados aleatorizados para comparar diferentes
-          estrategias de comunicación con los pacientes: desde recordatorios simples hasta mensajes que facilitan la
-          cancelación o reprogramación anticipada de los turnos.</p>
-      </div>
-    </div>
-  </dialog>
-  <dialog class="ia-modal ia-modal--yellow" id="ia-modal-7" aria-labelledby="ia-modal-5-title">
-    <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
-    <div class="ia-modal-inner">
-      <div class="ia-modal-left">
-        <h3 class="ia-modal-title" id="ia-modal-5-title">Modelo predictivo de ausentismo en centros de salud</h3>
-      </div>
-      <div class="ia-modal-right">
-        <span>Anticipamos problemas para mejorar el acceso a la salud.</span>
-        <p>Uno de los principales desafíos de los Centros de Atención Primaria de la Salud (CAPS) es el ausentismo a los
-          turnos médicos. El análisis de los registros históricos permitió identificar que aproximadamente el 21 % de
-          los turnos programados no se concretan por inasistencia de los pacientes, lo que representa una pérdida de
-          capacidad de atención en un contexto de alta demanda.</p>
-        <p>Para abordar esta problemática, desarrollamos un modelo predictivo basado en aprendizaje automático que
-          analiza información histórica, características de los turnos y patrones de asistencia para identificar
-          anticipadamente aquellos con mayor riesgo de inasistencia.</p>
-        <p>Esta herramienta permite a los equipos municipales organizar acciones preventivas, como el envío de
-          recordatorios personalizados y la posibilidad de cancelar o reprogramar turnos con anticipación. De esta
-          manera, buscamos recuperar espacios disponibles para que otros vecinos puedan acceder a la atención médica.
-        </p>
-      </div>
-    </div>
-  </dialog>
+      <dialog class="ia-modal ia-modal--visual ia-modal--blue" id="ia-modal-2" aria-labelledby="ia-modal-2-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
+            aria-hidden="true"></i></button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <span class="ia-modal-status ia-modal-status--live">En curso</span>
+            <h3 class="ia-modal-title" id="ia-modal-2-title">Modelo Predictivo de Ausentismo en Centros de Salud</h3>
+            <div class="ia-modal-text">
+              <p>Desde la Municipalidad de la Ciudad de Mendoza impulsamos el desarrollo de un modelo predictivo de
+                ausentismo
+                en los Centros de Atención Primaria de la Salud (CAPS), una herramienta que utiliza inteligencia artificial
+                y
+                análisis de datos para anticipar posibles inasistencias a los turnos médicos.</p>
+              <p>A partir del análisis de información histórica, características de los turnos y patrones de asistencia, el
+                sistema identifica distintos niveles de riesgo y permite priorizar acciones preventivas de contacto y
+                seguimiento de pacientes.</p>
+              <p>La solución integra tecnologías de aprendizaje automático, procesamiento de datos y visualización
+                interactiva
+                mediante un tablero de gestión que facilita el trabajo de los equipos municipales. Además, incorpora
+                mecanismos de trazabilidad y evaluación para garantizar un uso responsable y transparente de la información.
+              </p>
+              <p>El proyecto busca optimizar el aprovechamiento de los turnos disponibles, fortalecer la gestión de los
+                servicios de salud y contribuir a mejorar el acceso a la atención médica, transformando los datos en
+                herramientas concretas para la toma de decisiones.</p>
+              <p>Esta iniciativa representa un avance hacia una salud pública más inteligente, preventiva y centrada en las
+                personas, donde la tecnología acompaña a los equipos profesionales para mejorar la calidad de los servicios
+                municipales.</p>
+            </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="health" role="img"
+              aria-label="Animación de turnos médicos con nivel de riesgo"></canvas>
+          </div>
+        </div>
+      </dialog>
 
+      <dialog class="ia-modal ia-modal--visual ia-modal--green" id="ia-modal-3" aria-labelledby="ia-modal-3-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
+            aria-hidden="true"></i></button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <span class="ia-modal-status ia-modal-status--proposed">Piloto propuesto</span>
+            <h3 class="ia-modal-title" id="ia-modal-3-title">Inteligencia urbana</h3>
+            <div class="ia-modal-text">
+              <p>Piloto orientado a incorporar inteligencia artificial sobre las cámaras existentes para detectar
+                situaciones,
+                generar información y fortalecer la capacidad de respuesta municipal. La propuesta explora el uso de visión
+                artificial para transformar imágenes en datos útiles para la gestión urbana y la toma de decisiones.</p>
+            </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="urban" role="img"
+              aria-label="Animación de cámaras detectando vehículos"></canvas>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="ia-modal ia-modal--visual ia-modal--red" id="ia-modal-4" aria-labelledby="ia-modal-4-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar"><i class="fa-solid fa-xmark"
+            aria-hidden="true"></i></button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <span class="ia-modal-status ia-modal-status--proposed">Piloto propuesto</span>
+            <h3 class="ia-modal-title" id="ia-modal-4-title">Gestión documental inteligente</h3>
+            <div class="ia-modal-text">
+              <p>Piloto que explora el uso de inteligencia artificial para modernizar la gestión de documentos, normativa y
+                expedientes municipales. Permite realizar búsquedas semánticas, consultar documentación mediante lenguaje
+                natural y asistir a los equipos municipales durante la gestión de procedimientos administrativos.</p>
+            </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="docs" role="img"
+              aria-label="Animación de búsqueda inteligente de documentos"></canvas>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="ia-modal ia-modal--yellow" id="ia-modal-5" aria-labelledby="ia-modal-5-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <h3 class="ia-modal-title" id="ia-modal-5-title">Un Comité de Inteligencia Artificial para orientar la
+              transformación</h3>
+          </div>
+          <div class="ia-modal-right">
+            <p>Como parte de este compromiso, promovemos el Comité de Inteligencia Artificial de la Ciudad de Mendoza, un
+              espacio institucional orientado a acompañar, coordinar y establecer criterios para la incorporación
+              responsable de estas tecnologías en las distintas áreas municipales.</p>
+            <p>A través de este enfoque buscamos garantizar que los proyectos de inteligencia artificial contemplen la
+              protección de datos, la supervisión humana, la prevención de sesgos y la evaluación continua de sus
+              resultados.</p>
+            <p>Nuestro objetivo es consolidar una administración pública que aproveche el potencial de la inteligencia
+              artificial para optimizar procesos, fortalecer las políticas públicas y mejorar los servicios a la ciudadanía,
+              manteniendo siempre a las personas en el centro de cada decisión.</p>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="ia-modal ia-modal--visual ia-modal--yellow" id="ia-modal-6" aria-labelledby="ia-modal-6-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <h3 class="ia-modal-title" id="ia-modal-6-title">Piloto de evaluación de intervenciones para reducir el
+              ausentismo</h3>
+            <div class="ia-modal-text">
+            <span class="ia-modal-lead">Utilizamos evidencia científica para descubrir qué soluciones funcionan.</span>
+            <p>Predecir un problema es solo el primer paso. También necesitamos comprender qué intervenciones son realmente
+              efectivas para resolverlo.</p>
+            <p>En el marco de la iniciativa LAC AI Accelerator, impulsada por el Banco Mundial, y mediante la colaboración
+              entre la Municipalidad de la Ciudad de Mendoza, el Banco Mundial y NTT DATA, impulsamos un proyecto piloto que
+              integra modelos predictivos con metodologías de evaluación de impacto.</p>
+            <p>La propuesta contempla la implementación de ensayos controlados aleatorizados para comparar diferentes
+              estrategias de comunicación con los pacientes: desde recordatorios simples hasta mensajes que facilitan la
+              cancelación o reprogramación anticipada de los turnos.</p>
+          </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="trial" role="img"
+              aria-label="Animación de pacientes asignados al azar a tres estrategias de comunicación, con su nivel de asistencia"></canvas>
+          </div>
+        </div>
+      </dialog>
+      <dialog class="ia-modal ia-modal--visual ia-modal--yellow" id="ia-modal-7" aria-labelledby="ia-modal-7-title">
+        <button type="button" class="ia-modal-close" data-ia-close aria-label="Cerrar">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <div class="ia-modal-inner">
+          <div class="ia-modal-left">
+            <h3 class="ia-modal-title" id="ia-modal-7-title">Modelo predictivo de ausentismo en centros de salud</h3>
+            <div class="ia-modal-text">
+            <span class="ia-modal-lead">Anticipamos problemas para mejorar el acceso a la salud.</span>
+            <p>Uno de los principales desafíos de los Centros de Atención Primaria de la Salud (CAPS) es el ausentismo a los
+              turnos médicos. El análisis de los registros históricos permitió identificar que aproximadamente el 21 % de
+              los turnos programados no se concretan por inasistencia de los pacientes, lo que representa una pérdida de
+              capacidad de atención en un contexto de alta demanda.</p>
+            <p>Para abordar esta problemática, desarrollamos un modelo predictivo basado en aprendizaje automático que
+              analiza información histórica, características de los turnos y patrones de asistencia para identificar
+              anticipadamente aquellos con mayor riesgo de inasistencia.</p>
+            <p>Esta herramienta permite a los equipos municipales organizar acciones preventivas, como el envío de
+              recordatorios personalizados y la posibilidad de cancelar o reprogramar turnos con anticipación. De esta
+              manera, buscamos recuperar espacios disponibles para que otros vecinos puedan acceder a la atención médica.
+            </p>
+          </div>
+          </div>
+          <div class="ia-modal-right">
+            <canvas class="ia-modal-canvas" data-anim="predict" role="img"
+              aria-label="Animación de un modelo que detecta un turno con riesgo de inasistencia, envía un recordatorio y recupera el espacio"></canvas>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- 2) Documentos (PDF) -->
+    <section data-modal-group="documentos" aria-label="Modal de documentos">
+      <dialog class="viewer-modal viewer-modal--doc" id="pdf-modal" aria-labelledby="pdf-modal-title">
+        <div class="viewer-modal__bar">
+          <h3 class="viewer-modal__title" id="pdf-modal-title">Documento</h3>
+          <a class="viewer-modal__ext" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Abrir en pestaña nueva</span></a>
+          <button type="button" class="viewer-modal__close" data-modal-close aria-label="Cerrar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <iframe class="viewer-modal__frame" title="Visor de documento" allowfullscreen></iframe>
+      </dialog>
+    </section>
+
+    <!-- 3) Tableros -->
+    <section data-modal-group="tableros" aria-label="Modales de tableros">
+      <dialog class="viewer-modal viewer-modal--tablero" id="tablero-censo" aria-labelledby="tablero-censo-title">
+        <div class="viewer-modal__bar">
+          <h3 class="viewer-modal__title" id="tablero-censo-title">Censo</h3>
+          <a class="viewer-modal__ext" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Abrir en pestaña nueva</span></a>
+          <button type="button" class="viewer-modal__close" data-modal-close aria-label="Cerrar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <iframe class="viewer-modal__frame" title="Tablero: Censo" allowfullscreen></iframe>
+      </dialog>
+      <dialog class="viewer-modal viewer-modal--tablero" id="tablero-accidentes" aria-labelledby="tablero-accidentes-title">
+        <div class="viewer-modal__bar">
+          <h3 class="viewer-modal__title" id="tablero-accidentes-title">Accidentes viales</h3>
+          <a class="viewer-modal__ext" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Abrir en pestaña nueva</span></a>
+          <button type="button" class="viewer-modal__close" data-modal-close aria-label="Cerrar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <iframe class="viewer-modal__frame" title="Tablero: Accidentes viales" allowfullscreen></iframe>
+      </dialog>
+      <dialog class="viewer-modal viewer-modal--tablero" id="tablero-girsu" aria-labelledby="tablero-girsu-title">
+        <div class="viewer-modal__bar">
+          <h3 class="viewer-modal__title" id="tablero-girsu-title">Gestión Integral de Residuos Sólidos Urbanos</h3>
+          <a class="viewer-modal__ext" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Abrir en pestaña nueva</span></a>
+          <button type="button" class="viewer-modal__close" data-modal-close aria-label="Cerrar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <iframe class="viewer-modal__frame" title="Tablero: Residuos sólidos urbanos" allowfullscreen></iframe>
+      </dialog>
+      <dialog class="viewer-modal viewer-modal--tablero" id="tablero-obras" aria-labelledby="tablero-obras-title">
+        <div class="viewer-modal__bar">
+          <h3 class="viewer-modal__title" id="tablero-obras-title">Obras públicas</h3>
+          <a class="viewer-modal__ext" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Abrir en pestaña nueva</span></a>
+          <button type="button" class="viewer-modal__close" data-modal-close aria-label="Cerrar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <iframe class="viewer-modal__frame" title="Tablero: Obras públicas" allowfullscreen></iframe>
+      </dialog>
+    </section>
+
+  </div>
+
+
+  <script src="scripts/ia-modal-canvas.js"></script>
   <script src="scripts/candado.js"></script>
   <script src="scripts/gestion-charts.js"></script>
   <script src="scripts/red.js"></script>
@@ -1149,7 +1352,6 @@
   <script src="scripts/gobbierno-abierto.js"></script>
   <script src="scripts/gestion-scroll.js"></script>
   <script src="scripts/gestion-animation.js"></script>
-  <script src="scripts/gestion-slider.js"></script>
   <script src="scripts/ia-modal.js"></script>
   <script src="scripts/header-responsive.js"></script>
   <script src="scripts/header-list.js"></script>
@@ -1159,12 +1361,82 @@
   <script src="scripts/gob-abierto-cards.js"></script>
   <script src="scripts/gob-abierto-scroll.js"></script>
   <script src="scripts/gob-card-expand.js"></script>
-  <script src="scripts/video-hero.js"></script>
   <script src="scripts/hero-scroll.js"></script>
   <script src="scripts/hero-click-scroll.js"></script>
   <script src="scripts/objetivos-acordion.js"></script>
   <script src="scripts/page-transition.js"></script>
+  <script src="scripts/viewver-modals.js"></script>
   <script type="module" src="scripts/newsletter.js"></script>
+
+  <script>
+    (function () {
+      /* ---- Ir al inicio: logo del nav (desktop y mobile) + botón flecha ---- */
+      // Fase de captura en window: corre antes que otros listeners de anclas (hero-click-scroll.js, etc.)
+      window.addEventListener('click', function (e) {
+        var t = e.target.closest && e.target.closest('[data-scroll-top]');
+        if (!t) return;
+        e.preventDefault();
+        e.stopPropagation();
+        closeMenu();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, true);
+
+      /* ---- Botón flecha: aparece al bajar ---- */
+      var topBtn = document.getElementById('backToTop');
+      function onScroll() {
+        topBtn.classList.toggle('is-visible', window.scrollY > 400);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---- Menú hamburguesa ---- */
+      var nav = document.getElementById('mNav');
+      var toggle = document.getElementById('mNavToggle');
+/* ---- Nav responsive: transparente dentro del hero, con fondo al salir de él ---- */
+var heroEl = document.getElementById('hero');
+var mq = window.matchMedia('(max-width: 992px)');
+
+function updateNavState() {
+  if (!mq.matches || !heroEl) {
+    nav.classList.remove('is-fixed');
+    return;
+  }
+  // Pasa a fijo cuando el hero ya casi salió de pantalla (alto aprox. del nav)
+  var heroBottom = heroEl.getBoundingClientRect().bottom;
+  nav.classList.toggle('is-fixed', heroBottom <= 70);
+}
+
+window.addEventListener('scroll', updateNavState, { passive: true });
+window.addEventListener('resize', updateNavState);
+mq.addEventListener('change', updateNavState);
+updateNavState();
+      function setMenu(open) {
+        nav.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      }
+      function closeMenu() { setMenu(false); }
+
+      toggle.addEventListener('click', function () {
+        setMenu(!nav.classList.contains('is-open'));
+      });
+      // Cerrar al elegir un enlace
+      nav.querySelectorAll('.m-nav__panel a').forEach(function (a) {
+        a.addEventListener('click', closeMenu);
+      });
+      // Cerrar al tocar fuera o con Escape
+      document.addEventListener('click', function (e) {
+        if (nav.classList.contains('is-open') && !nav.contains(e.target)) closeMenu();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); toggle.focus(); }
+      });
+      // Si se agranda la ventana a escritorio, cerrar
+      window.matchMedia('(min-width: 993px)').addEventListener('change', function (m) {
+        if (m.matches) closeMenu();
+      });
+    })();
+  </script>
 
 </body>
 

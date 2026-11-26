@@ -10,12 +10,12 @@ import {
 // 1) Pegá acá la config de tu proyecto
 //    (Firebase Console > Configuración del proyecto > Tus apps > App web)
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "000000000000",
-  appId: "TU_APP_ID",
+  apiKey: "AIzaSyCMLFbPqCZIvYiZrrZqGtgqB09ExYVB2II",
+  authDomain: "newsletter-1dd22.firebaseapp.com",
+  projectId: "newsletter-1dd22",
+  storageBucket: "newsletter-1dd22.firebasestorage.app",
+  messagingSenderId: "886393892965",
+  appId: "1:886393892965:web:440d8baa4f32b58178168c",
 };
 
 const app = initializeApp(firebaseConfig);

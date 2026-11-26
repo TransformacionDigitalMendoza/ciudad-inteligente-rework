@@ -146,7 +146,6 @@ body {
     background-color: #ffaf03;
     color: #242424;
     padding: 12px 24px;
-    border-radius: 10px;
     font-size: 1rem;
     font-weight: 700;
     white-space: nowrap;
@@ -243,8 +242,8 @@ body {
 
 .hero-aside-logos {
     position: absolute;
-    right: 60px;
-    bottom: 60px;
+    right: 30px;
+    bottom: 20px;
     display: flex;
     gap: 8px;
     z-index: 2;
@@ -257,9 +256,9 @@ body {
 
 .hero-medal img {
     display: block;
-    width: 80px;
+    width: 100px;
     height: auto;
-    background-color: aliceblue;
+    background-color: #242424;
     border-radius: 50%;
     padding: 5px;
     cursor: pointer;
@@ -2635,6 +2634,26 @@ body {
     transform: scale(1.06);
 }
 
+/* Con 5 segmentos la píldora se compacta en escritorio chico para no desbordar */
+@media (min-width: 993px) and (max-width: 1360px) {
+    .hero-nav__item {
+        padding-left: 16px;
+    }
+
+    .hero-nav__row--plain .hero-nav__item {
+        padding-right: 16px;
+    }
+
+    .hero-nav__chevron {
+        padding-right: 12px;
+    }
+
+    .hero-nav__label,
+    .hero-nav__value {
+        font-size: 0.8rem;
+    }
+}
+
 /* Mobile / tablet: el JS no anima; píldora fija abajo, tocar un segmento abre su menú */
 
 @media (max-width: 992px) {
@@ -2777,12 +2796,12 @@ html.ia-modal-open {
 
 .ia-modal-inner {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 56px;
     align-items: center;
     min-height: min(480px, calc(100vh - 40px));
     max-height: calc(100vh - 40px);
-    padding: 72px 64px 56px;
+    padding: 22px 64px 56px;
     overflow-y: auto;
     scrollbar-width: none;
     -ms-overflow-style: none;
@@ -2813,12 +2832,12 @@ html.ia-modal-open {
 }
 
 .ia-modal-title {
-    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    font-size: clamp(2.8rem, 6vw, 3.5rem);
     font-weight: 700;
     line-height: 1;
 }
 
-.ia-modal-right p {
+.ia-modal-title  p {
     font-size: 1.15rem;
     line-height: 1.7;
     opacity: 0.92;
@@ -3362,6 +3381,7 @@ html.ia-modal-open {
 
 .algoritmica-showcase__text {
     max-width: 420px;
+    padding-bottom: 20px;
 }
 
 .algoritmica-showcase__shade {
@@ -3376,6 +3396,7 @@ html.ia-modal-open {
 
 .algoritmica-showcase__cta:hover {
     color: #fff;
+    background-color: #e29b01;
 }
 
 /* Segundo botón (Decreto): contorno, misma silueta con esquina cortada */
@@ -3878,4 +3899,397 @@ html.ia-modal-open {
     .news-form__btn {
         width: 100%;
     }
+}
+
+/* ==========================================================================
+   Modales de proyectos de IA (ia-modal-1 a ia-modal-4)
+   Izquierda: estado + título + texto en columna.
+   Derecha: canvas animado del proyecto.
+   Se carga después de styles.css y solo afecta a .ia-modal--visual.
+   ========================================================================== */
+
+.ia-modal--visual .ia-modal-inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: clamp(32px, 4vw, 72px);
+    align-items: center;
+}
+
+/* Columna izquierda: estado, título y texto apilados */
+.ia-modal--visual .ia-modal-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 22px;
+    min-width: 0;
+}
+
+.ia-modal--visual .ia-modal-title {
+    font-size: clamp(2rem, 3.6vw, 3.6rem);
+    line-height: 1.05;
+}
+
+.ia-modal--visual .ia-modal-text {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ia-modal--visual .ia-modal-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    opacity: 0.92;
+}
+
+/* Columna derecha: panel con el canvas */
+.ia-modal--visual .ia-modal-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.ia-modal-canvas {
+    display: block;
+    width: 100%;
+    height: min(62vh, 560px);
+    border-radius: 24px;
+    background: rgba(240, 248, 255, 0.04);
+    border: 1px solid rgba(240, 248, 255, 0.08);
+}
+
+@media (max-width: 800px) {
+    .ia-modal--visual .ia-modal-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+    }
+
+    .ia-modal--visual .ia-modal-title {
+        font-size: clamp(1.8rem, 8vw, 2.6rem);
+    }
+
+    .ia-modal-canvas {
+        height: min(48vh, 360px);
+    }
+}
+
+
+/* ==========================================================
+   LOGO DEL NAV · BOTÓN VOLVER ARRIBA · NAV HAMBURGUESA
+   ========================================================== */
+
+/* Logo del nav clickeable (lleva al inicio) */
+.nav-logo a {
+    cursor: pointer;
+}
+
+.nav-logo a:focus-visible,
+.m-nav__logo:focus-visible {
+    outline: 2px solid #2f5fd6;
+    outline-offset: 3px;
+    border-radius: 8px;
+}
+
+/* ----- Botón flecha: abajo a la derecha, encima del traductor (GTranslate) ----- */
+.back-to-top {
+    --translator-gap: 72px; /* alto aprox. del selector de idioma + aire */
+    position: fixed;
+    right: 15px;
+    bottom: calc(var(--translator-gap) + env(safe-area-inset-bottom, 0px));
+    z-index: 998;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 50%;
+    background: #242424;
+    color: aliceblue;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(36, 36, 36, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease,
+        background 0.25s ease, color 0.25s ease;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: #ffaf03;
+    color: #242424;
+}
+
+.back-to-top:focus-visible {
+    outline: 2px solid #2f5fd6;
+    outline-offset: 3px;
+}
+
+/* ----- Nav hamburguesa (solo tablet / mobile) ----- */
+.m-nav {
+    display: none;
+}
+
+
+
+/* ===== Modales visor (documentos y tableros) ===== */
+.viewer-modal {
+    width: min(1100px, 94vw);
+    height: min(90vh, 900px);
+    max-width: none;
+    max-height: none;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+}
+
+.viewer-modal[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.viewer-modal::backdrop {
+    background: rgba(10, 15, 30, .65);
+    backdrop-filter: blur(4px);
+}
+
+.viewer-modal__bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: aliceblue;
+    border-bottom: 1px solid rgba(0, 0, 0, .08);
+}
+
+.viewer-modal__title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.viewer-modal__ext {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: .85rem;
+    font-weight: 600;
+    color: inherit;
+    text-decoration: none;
+    border: 1px solid rgba(0, 0, 0, .2);
+    transition: background .2s;
+}
+
+.viewer-modal__ext:hover {
+    background: rgba(0, 0, 0, .06);
+}
+
+.viewer-modal__close {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .08);
+    color: inherit;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.viewer-modal__close:hover {
+    background: rgba(0, 0, 0, .18);
+}
+
+.viewer-modal__frame {
+    flex: 1;
+    width: 100%;
+    border: 0;
+    background: #f3f3f3;
+}
+
+@media (max-width: 640px) {
+    .viewer-modal {
+        width: 100vw;
+        height: 100dvh;
+        border-radius: 0;
+    }
+
+    .viewer-modal__ext span {
+        display: none;
+    }
+}
+
+
+/* Tableros: más grandes que un documento */
+.viewer-modal--tablero {
+    width: min(1400px, 96vw);
+    height: min(92vh, 960px);
+}
+
+/* Contenedor único de modales (los <dialog> se muestran en la top layer) */
+.modals-root,
+.modals-root > section {
+    display: contents;
+}
+
+/* Subtítulo destacado dentro de la columna de texto (modales 6 y 7) */
+.ia-modal--visual .ia-modal-lead {
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #f0f8ff;
+}
+
+
+/* ==========================================================================
+   waves.css — Ondas institucionales (Municipalidad de la Ciudad de Mendoza)
+   Colores tomados del logo: turquesa #009ba8 y verde #a2c962.
+   - .wave-divider : separador entre secciones (3 capas animadas)
+   - .wave-edge    : cintas laterales en las secciones claras
+   - .footer-waves : cierre ondulado al pie de la página
+   Todo es decorativo (aria-hidden, pointer-events: none).
+   ========================================================================== */
+
+:root {
+    --brand-teal: #009ba8;
+    --brand-green: #a2c962;
+    --wave-h: clamp(64px, 9vw, 140px);
+    --edge-w: clamp(10px, 2.4vw, 40px);
+
+    /* Onda horizontal (periódica, se repite sin cortes) */
+    --wave-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 60C200 0 400 0 600 60S1000 120 1200 60V120H0Z'/%3E%3C/svg%3E");
+    /* Onda vertical para los bordes */
+    --wave-mask-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 1200' preserveAspectRatio='none'%3E%3Cpath d='M0 0H60C0 200 0 400 60 600S120 1000 60 1200H0Z'/%3E%3C/svg%3E");
+}
+
+/* ---------- Separadores entre secciones ---------- */
+.wave-divider {
+    position: relative;
+    z-index: 3;
+    height: var(--wave-h);
+    background: var(--from, #f0f8ff);
+    overflow: hidden;
+    pointer-events: none;
+    line-height: 0;
+}
+
+.wave-divider .w,
+.footer-waves .w {
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: calc(100% + var(--tile));
+    height: var(--h);
+    background: var(--c);
+    -webkit-mask: var(--wave-mask) 0 0 / var(--tile) 100% repeat-x;
+    mask: var(--wave-mask) 0 0 / var(--tile) 100% repeat-x;
+    animation: wave-drift var(--dur) linear infinite;
+    will-change: transform;
+}
+
+.w--1 {
+    --c: var(--brand-green);
+    --h: 100%;
+    --tile: 1200px;
+    --dur: 38s;
+    opacity: 0.92;
+}
+
+.w--2 {
+    --c: var(--brand-teal);
+    --h: 78%;
+    --tile: 900px;
+    --dur: 30s;
+    animation-direction: reverse;
+    animation-delay: -9s;
+}
+
+.w--3 {
+    --c: var(--to, #242424);
+    --h: 56%;
+    --tile: 1000px;
+    --dur: 44s;
+    animation-delay: -17s;
+}
+.w--4 {
+    --c: var(--to, #f0f8ff);
+    --h: 56%;
+    --tile: 1000px;
+    --dur: 44s;
+    animation-delay: -17s;
+}
+@keyframes wave-drift {
+    to {
+        transform: translateX(calc(-1 * var(--tile)));
+    }
+}
+
+/* ---------- Cierre del footer ---------- */
+.site-footer {
+    padding-bottom: calc(20px + var(--wave-h) * 0.7);
+}
+
+.site-footer .footer-inner,
+.site-footer .footer-bottom {
+    position: relative;
+    z-index: 1;
+}
+
+.footer-waves {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: calc(var(--wave-h) * 0.8);
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.footer-waves .w--1 {
+    --h: 100%;
+}
+
+.footer-waves .w--2 {
+    --h: 66%;
+}
+
+/* ---------- Accesibilidad: movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+
+    .wave-divider .w,
+    .footer-waves .w,
+    .wave-edge .e {
+        animation: none;
+    }
+}
+
+/* ---------- Móvil: ondas más cortas para que se noten ---------- */
+@media (max-width: 700px) {
+    .w--1 { --tile: 520px; }
+    .w--2 { --tile: 400px; }
+    .w--3 { --tile: 440px; }
+    .e--1 { --tile: 700px; }
+    .e--2 { --tile: 520px; }
 }
