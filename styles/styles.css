@@ -1520,6 +1520,17 @@ body {
     z-index: 5;
 }
 
+/* Variante "hacia arriba": se ancla por abajo y crece sobre las demás tarjetas,
+   así no se recorta contra el borde inferior de la grilla */
+.gsel__card--up .gsel__face {
+    top: auto;
+    bottom: 0;
+}
+
+.gsel__card--up.is-open .gsel__face {
+    box-shadow: 0 -24px 48px rgba(0, 0, 0, .4);
+}
+
 .gsel__card--exp.is-open .gsel__face {
     width: calc(200% + var(--gsel-gap));
     box-shadow: 0 24px 48px rgba(0, 0, 0, .4);
@@ -4292,4 +4303,39 @@ html.ia-modal-open {
     .w--3 { --tile: 440px; }
     .e--1 { --tile: 700px; }
     .e--2 { --tile: 520px; }
+}
+
+/* Espacio para el logo sobre el título del modal (modal del Comité de IA) */
+.ia-modal-logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 72px;
+    
+}
+
+.ia-modal-logo img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Mientras no tenga logo, se ve un recuadro punteado (desaparece al agregar el <img>) */
+.ia-modal-logo:empty {
+    max-width: 220px;
+    border: 2px dashed rgba(240, 248, 255, 0.25);
+    border-radius: 14px;
+}
+
+.ia-modal-logo:empty::before {
+    content: "Logo";
+    margin: auto;
+    color: rgba(240, 248, 255, 0.4);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
